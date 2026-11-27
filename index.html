@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Achados e perdidos da faculdade</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Achados e perdidos</h1>
+      <p>Cadastre os objetos encontrados na faculdade e acompanhe as devoluções.</p>
+    </header>
+    <div class="painel">
+      <section>
+        <h2>Cadastrar objeto</h2>
+        <form id="cadastro">
+          <label>Objeto<input name="objeto" required maxlength="80" placeholder="Ex. Carregador de notebook"></label>
+          <label>Descrição<textarea name="descricao" required maxlength="300" rows="3" placeholder="Cor, marca ou algum detalhe para reconhecer"></textarea></label>
+          <label>Onde foi encontrado?<input name="local" required maxlength="100"></label>
+          <label>Data em que foi encontrado<input type="date" name="data" required></label>
+          <label>Onde retirar?<input name="retirada" required maxlength="100"></label>
+          <button>Cadastrar objeto</button>
+        </form>
+      </section>
+      <section>
+        <h2>Objetos cadastrados</h2>
+        <p id="vazio">Nenhum objeto cadastrado.</p>
+        <ul id="lista"></ul>
+      </section>
+    </div>
+    <p id="aviso" role="status"></p>
+  </main>
+</body>
+</html>
